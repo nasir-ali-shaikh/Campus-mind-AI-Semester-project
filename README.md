@@ -1,0 +1,1 @@
+# Campus-mind-AI-Semester-project
